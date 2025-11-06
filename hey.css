@@ -1,0 +1,133 @@
+.yours{
+    font-size: 100px;
+    font-family: 'Courier New', Courier ;
+    color:palevioletred;
+    text-align: center;
+ 
+
+}
+.hi{
+    color: palevioletred;
+    font-size: 50px;
+    text-align: center;
+}
+body{
+    background-color: pink;
+    text-align: center;
+    align-items: center;
+}
+.ehh{
+    color: palevioletred;
+    text-align: center;
+    font-size: 10vh;
+}
+.hehe{
+    height: 200px;
+    width: 400px;
+    border-radius: 10px;
+}
+li{
+    list-style-position: inside;
+   
+}
+.cute{
+    color: rgb(136, 20, 58);
+    font-size: 5vh;
+}
+#be{
+    color: red;
+    font-size: 30px;
+}
+#bo{
+    color: lightsalmon;
+    font-size: 30px;
+}
+#bu{
+    color: violet;
+    font-size: 30px;
+}
+@media(max-width:1250px){
+   .fink{
+    background-color: pink;
+    justify-content: space-evenly;
+    align-items: center;
+ 
+   }
+   .ehh{
+    color: palevioletred;
+   }
+   body{
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-wrap: wrap;
+    flex-direction: space-evenly;
+}
+}
+.ohh{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+#ga{
+    color:red;
+  font-size: 25px;
+}
+#gi{
+    color: lightsalmon;
+    font-size: 25px;
+
+}
+#ge{
+    color: violet;
+    font-size: 25px;
+}
+#ca{
+    color: red;
+    font-size: 30px;
+}
+#ci{
+    color: lightsalmon;
+    font-size: 30px;
+}
+#ce{
+    color: violet;
+    font-size: 30px;
+}
+#pit{
+    display: flex;
+    flex-direction: row ;  
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-between;
+
+}
+.fink{
+    height: 180px;
+    width:180px;
+    background-color: rgb(236, 94, 172);
+}
+img{
+    align-items: center;
+    text-align: center;
+}
+.class{
+    font-size:25px;
+    color: palevioletred;
+}
+nav{
+    background-color: rgb(221, 112, 148);
+    text-align: center;
+    padding: 10px;
+
+}
+.love{
+    font-size: 50px;
+    color: palevioletred;
+}
+
+
+
